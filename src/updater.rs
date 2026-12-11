@@ -99,7 +99,7 @@ pub fn update_controlling_session_count(count: usize) {
 
 #[allow(dead_code)]
 pub fn start_auto_update() {
-    let _sender = TX_MSG.lock().unwrap();
+    // Automatic version updates are disabled in this build.
 }
 
 #[allow(dead_code)]

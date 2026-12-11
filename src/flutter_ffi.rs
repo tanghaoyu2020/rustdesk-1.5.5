@@ -2903,6 +2903,11 @@ pub fn main_set_common(_key: String, _value: String) {
         });
     }
     #[cfg(any(target_os = "windows", target_os = "macos"))]
+    if _key == "download-new-version" || _key == "update-me" {
+        // In-app version updates are disabled in this build.
+        return;
+    }
+    #[cfg(any(target_os = "windows", target_os = "macos"))]
     {
         use crate::updater::get_update_download_file_from_url;
         if _key == "download-new-version" {

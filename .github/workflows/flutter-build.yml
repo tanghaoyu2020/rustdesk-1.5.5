@@ -12,6 +12,7 @@ on:
       publish-update-metadata:
         type: boolean
         default: false
+  workflow_dispatch:  
 
 # NOTE: F-Droid builder script 'flutter/build_fdroid.sh' reads environment
 # variables from this workflow!
